@@ -1,0 +1,6 @@
+Expérience,Famille,Optimiseur,lr,Paramètres entraînables,Meilleure époque,F1 val,Durée (min)
+A1,CNN de zéro,"SGD (momentum 0,9)",0.01,94986,5,0.376,21.5
+A2,CNN de zéro,Adam,0.001,94986,9,0.49,26.9
+A2b,CNN de zéro,Adam,0.003,94986,10,0.541,26.5
+B1,Transfert,"SGD (momentum 0,9)",0.01,5130,5,0.952,18.8
+B2,Transfert,Adam,0.001,5130,2,0.956,11.8
